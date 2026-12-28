@@ -195,6 +195,13 @@ tests/                     pure-Python tests (no Core or Godot needed)
 - 示例分数来自对 skill 自带胶囊 Lab 渲染的独立评审（十六个中有两个被判为 `iterate`）；依赖它们之前请重新构建并复查。
 - `soft` 粒子已在 Forward+ 中验证（只会对不透明深度淡出）；Compatibility 渲染器没有深度纹理，无法使用它们。
 
+## KanaWorks 的其他免费工具
+
+<a href="https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.zh-CN.md"><img src="https://raw.githubusercontent.com/kanaworksai-hue/kanaworks-blender-addons/main/docs/assets/banner-zh.jpg" width="640" alt="KanaWorks Blender Add-ons"></a>
+
+- **[KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.zh-CN.md)**：一键把 3D 变成漫画、手绘画、钢笔线稿、钩针玩偶或动画背景，共 8 款，免费开源。
+- **[Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp)**：对 AI 智能体说一句，就能在自己的电脑上做 BGM、音效和歌曲。
+
 ## 开发
 
 ```sh

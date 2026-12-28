@@ -193,6 +193,13 @@ tests/                     pure-Python tests (no Core or Godot needed)
 - サンプルのスコアは、スキル同梱のカプセル Lab でのレンダーに対する独立レビューの結果です（16 種のうち 2 種は `iterate` 判定）。頼りにする前に、ビルドとレビューをやり直してください。
 - `soft` パーティクルは Forward+ で検証済みです（フェードするのは不透明な深度に対してだけです）。Compatibility レンダラーには深度テクスチャがなく、使用できません。
 
+## KanaWorks のほかの無料ツール
+
+<a href="https://github.com/kanaworksai-hue/kanaworks-blender-addons"><img src="https://raw.githubusercontent.com/kanaworksai-hue/kanaworks-blender-addons/main/docs/assets/banner-ja.jpg" width="640" alt="KanaWorks Blender Add-ons"></a>
+
+- **[KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons)**：3D をボタンひとつで、コミック、手描きの絵、ペン画、あみぐるみ、アニメ背景に変える無料アドオン集。全8種、オープンソースです。
+- **[Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp)**：AI エージェントに頼むだけで、BGM・効果音・歌を自分のパソコンで作れます。
+
 ## 開発
 
 ```sh

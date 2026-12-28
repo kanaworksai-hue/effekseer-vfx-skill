@@ -225,6 +225,13 @@ tests/                     pure-Python tests (no Core or Godot needed)
 - `soft` 파티클은 Forward+에서 검증되었습니다(불투명 깊이에 대해서만 페이드됩니다). Compatibility 렌더러에는
   깊이 텍스처가 없어 사용할 수 없습니다.
 
+## KanaWorks의 다른 무료 도구
+
+<a href="https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.ko.md"><img src="https://raw.githubusercontent.com/kanaworksai-hue/kanaworks-blender-addons/main/docs/assets/banner-ko.jpg" width="640" alt="KanaWorks Blender Add-ons"></a>
+
+- **[KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.ko.md)**: 클릭 한 번으로 3D를 만화, 손그림, 펜화, 손뜨개 인형, 애니메이션 배경으로 바꿔 주는 무료 오픈소스 애드온 8가지입니다.
+- **[Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp)**: AI 에이전트에게 부탁하면 내 컴퓨터에서 배경 음악, 효과음, 노래를 만들어 줍니다.
+
 ## 개발
 
 ```sh

@@ -224,6 +224,13 @@ tests/                     pure-Python tests (no Core or Godot needed)
 - `soft` particles are verified in Forward+ (they fade against opaque depth only); the Compatibility renderer has no
   depth texture and cannot use them.
 
+## More free tools from KanaWorks
+
+<a href="https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/kanaworksai-hue/kanaworks-blender-addons/main/docs/assets/banner-en.jpg" width="640" alt="KanaWorks Blender Add-ons"></a>
+
+- **[KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.en.md)**: 8 free, open-source add-ons that turn 3D into comics, paintings, pen drawings, crochet dolls or anime backgrounds in one click.
+- **[Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp)**: music, sound effects and songs, made on your own computer by asking your AI agent.
+
 ## Development
 
 ```sh

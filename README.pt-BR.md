@@ -164,6 +164,13 @@ tests/                     pure-Python tests (no Core or Godot needed)
 - As notas dos exemplos vêm de uma revisão independente dos renders da própria skill no Lab com cápsulas (dois dos dezesseis foram avaliados como `iterate`); refaça o build e a revisão antes de confiar nelas.
 - As partículas `soft` estão verificadas no Forward+ (o fade acontece apenas contra a profundidade opaca); o renderer Compatibility não tem textura de profundidade e não consegue usá-las.
 
+## Outras ferramentas grátis da KanaWorks
+
+<a href="https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/kanaworksai-hue/kanaworks-blender-addons/main/docs/assets/banner-pt.jpg" width="640" alt="KanaWorks Blender Add-ons"></a>
+
+- **[KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/README.pt-BR.md)**: 8 add-ons grátis e open source que transformam 3D em quadrinhos, pinturas, desenhos a nanquim, bonecos de crochê ou cenários de anime com um clique.
+- **[Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp)**: músicas, efeitos sonoros e canções feitos no seu próprio computador; é só pedir ao seu agente de IA.
+
 ## Desenvolvimento
 
 ```sh
